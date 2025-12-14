@@ -1,0 +1,13 @@
+Untuk hasil maksimal, silakan tambahkan file-file berikut ke folder public:
+
+/public/images/
+- hero-bg.jpg (background untuk hero section)
+- portfolio1.jpg, portfolio2.jpg, portfolio3.jpg (gambar portfolio)
+- portfolio-1.jpg hingga portfolio-6.jpg (gallery portfolio pricing page)
+- testimonial-thumb.jpg (thumbnail video testimonial)
+
+/public/videos/
+- hero-background.mp4 (video background hero section)
+- testimonial1.mp4, testimonial2.mp4 (video testimonial client)
+
+Anda bisa mengganti semua path di kode sesuai dengan lokasi file gambar dan video yang Anda miliki.
